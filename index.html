@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbf8f1">
+  <meta name="description" content="Portfolio de Guillermo Neculqueo, desarrollador frontend y administrador de sistemas Linux.">
+  <title>Guillermo Neculqueo — Desarrollador web</title>
+  <script>
+    try {
+      const savedTheme = localStorage.getItem('portfolio-theme');
+      if (savedTheme === 'dark' || (!savedTheme && matchMedia('(prefers-color-scheme: dark)').matches)) document.documentElement.dataset.theme = 'dark';
+    } catch (_) {}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" type="module"></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="header">
+    <nav class="nav wrap" aria-label="Navegación principal">
+      <a class="logo" href="#inicio" aria-label="Guillermo Neculqueo, inicio">guille<span>.</span></a>
+      <div class="nav-links"><a href="#sobre-mi">Sobre mí</a><a href="#proyectos">Proyectos</a><a href="#contacto">Contacto <span>↗</span></a><button class="theme-toggle" type="button" aria-label="Activar modo oscuro" title="Cambiar tema"><span aria-hidden="true">☾</span></button></div>
+    </nav>
+  </header>
+  <main id="contenido">
+    <section class="hero wrap" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span> HOLA, SOY GUILLE <span class="wave">✳</span></p>
+        <h1 class="intro-title">Ideas que toman <span>forma</span> en la web<span class="period">.</span></h1>
+        <p class="hero-description">Soy Guillermo Neculqueo, desarrollador web con corazón frontend, curiosidad por el backend y muchas ganas de seguir creando.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#proyectos">Explorá mis proyectos <span>↗</span></a><a class="text-link" href="#sobre-mi">Un poco sobre mí <span>↓</span></a></div>
+        <div class="hero-note"><span class="tiny-sun">✳</span><span>Diseño, código y un poquito de curiosidad.</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="art-caption"><span>UN GUSTO</span><span>CONOCERTE ↘</span></div>
+        <div class="portrait-blob"><div class="water-ring"></div><img src="assets/perfil.jpg" alt="Guillermo Neculqueo al aire libre"></div>
+        <div class="sticker sticker-top">✳</div><div class="sticker sticker-bottom"><span>HECHO CON</span><strong>♥ y código</strong></div>
+        <span class="art-sparkle">✺</span>
+      </div>
+      <a href="#sobre-mi" class="scroll-note">DESLIZÁ PARA EXPLORAR <span>↓</span></a>
+    </section>
+    <div class="ticker" aria-hidden="true"><div>CREAR <span>✳</span> APRENDER <span>✳</span> COMPARTIR <span>✳</span> CREAR <span>✳</span> APRENDER <span>✳</span> COMPARTIR <span>✳</span> CREAR <span>✳</span> APRENDER <span>✳</span> COMPARTIR <span>✳</span></div></div>
+    <section class="about section wrap" id="sobre-mi">
+      <span class="background-shape shape-about" aria-hidden="true">✺</span>
+      <div class="section-intro reveal"><p class="eyebrow"><span class="section-number">01 /</span> UN POCO DE MÍ <span class="section-charm charm-peach" aria-hidden="true">✳</span></p><h2>Detrás del <em>código.</em></h2><p class="section-lead">La tecnología me gusta más cuando nos acerca a las personas.</p></div>
+      <div class="about-content reveal"><p>Me encanta transformar ideas en experiencias web claras, útiles y con personalidad. Mi camino empezó con el frontend y, trabajando en equipo, también me llevó a meter las manos en el backend.</p><p>Participé en proyectos colaborativos de No Country, trabajos con clientes reales y desafíos de formación. También soy administrador de sistemas Linux y sigo aprendiendo cosas nuevas en la universidad.</p><div class="skills"><span>Frontend</span><span>JavaScript</span><span>React</span><span>Backend</span><span>Linux</span><span>Trabajo en equipo</span></div></div>
+    </section>
+    <section class="journey section wrap" id="formacion">
+      <span class="background-shape shape-journey" aria-hidden="true">✿</span>
+      <div class="section-intro reveal"><p class="eyebrow"><span class="section-number">02 /</span> MI RECORRIDO <span class="section-charm charm-sage" aria-hidden="true">✿</span></p><h2>Siempre en <em>camino.</em></h2><p class="section-lead">Aprender, compartir y poner las manos en acción.</p></div>
+      <div class="journey-list reveal">
+        <article><span class="journey-year">2022</span><div><h3>Administración de Sistemas y Software Libre</h3><p>Tecnicatura universitaria · Universidad Nacional del Comahue</p></div></article>
+        <article><span class="journey-year">2023</span><div><h3>Frontend con React</h3><p>Diploma · Coderhouse</p></div></article>
+        <article><span class="journey-year">2021</span><div><h3>Programación Web Full Stack PHP</h3><p>Diplomatura · UTN Regional Resistencia</p></div></article>
+        <article><span class="journey-year">UNCo</span><div><h3>Tecnicatura Universitaria en Programación Web</h3><p>Universidad Nacional del Comahue · Pendiente el trabajo final</p></div></article>
+        <article><span class="journey-year">IPAP</span><div><h3>Soporte de Infraestructura de Tecnología de la Información</h3><p>IPAP · Último año</p></div></article>
+      </div>
+    </section>
+    <section class="projects-section" id="proyectos">
+      <span class="background-shape shape-projects" aria-hidden="true">✳</span>
+      <span class="background-shape shape-projects-bottom" aria-hidden="true">✿</span>
+      <div class="wrap section">
+        <div class="projects-heading reveal"><div><p class="eyebrow"><span class="section-number">03 /</span> COSAS QUE FUI CREANDO <span class="section-charm charm-butter" aria-hidden="true">✺</span></p><h2>Proyectos con <em>historia.</em></h2></div><p>Algunos nacieron en equipo, otros estudiando. Todos me dejaron algo para aprender.</p></div>
+        <div class="filter-bar" role="group" aria-label="Filtrar proyectos"><button class="filter active" data-filter="todos" aria-pressed="true">Todos</button><button class="filter" data-filter="equipo" aria-pressed="false">En equipo</button><button class="filter" data-filter="formacion" aria-pressed="false">Formación</button><button class="filter" data-filter="otros" aria-pressed="false">Otros proyectos</button><span class="project-count" aria-live="polite"></span></div>
+        <div class="project-grid" id="project-grid"></div>
+        <nav class="pagination" aria-label="Páginas de proyectos" hidden></nav>
+        <p class="project-footnote">Hay más ideas y proyectos en camino. <span>✳</span></p>
+      </div>
+    </section>
+    <section class="contact section wrap" id="contacto">
+      <div class="contact-card reveal">
+        <div class="contact-flower" aria-hidden="true">✳</div>
+        <p class="eyebrow">04 / &nbsp; HABLEMOS <span class="section-charm charm-peach" aria-hidden="true">✳</span></p><h2>Las buenas ideas<br>empiezan con un <em>hola.</em></h2><p>¿Tenés un proyecto, una idea o simplemente querés conectar? Me encantará leerte.</p><div class="contact-actions"><a class="button button-dark" href="mailto:guillermoneculqueo@gmail.com">Escribime un mail <span>↗</span></a><a class="contact-social" href="https://github.com/guillenec" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a class="contact-social" href="https://www.linkedin.com/in/guillermoagustinneculqueo/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></div>
+    </section>
+  </main>
+  <footer class="wrap footer"><a class="logo" href="#inicio">guille<span>.</span></a><p>Hecho con curiosidad y mucho café <span>✳</span></p><a href="#inicio">VOLVER ARRIBA ↑</a></footer>
+</body>
+</html>
