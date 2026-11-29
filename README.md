@@ -2,6 +2,8 @@
 
 Portfolio nuevo, independiente del portfolio anterior. Está hecho con HTML, CSS y JavaScript vanilla, sin dependencias ni compilación.
 
+Los cambios de diseño y contenido se registran en la [bitácora del portfolio](BITACORA.md).
+
 ## Verlo localmente
 
 Desde esta carpeta:

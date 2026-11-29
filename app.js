@@ -1,10 +1,21 @@
 const projects = [
   { name: 'Clinic Hub', type: 'equipo', label: 'NO COUNTRY · EN EQUIPO', description: 'Una plataforma creada en equipo, donde empecé en frontend y también participé en backend.', tags: ['Frontend', 'Backend', 'Colaboración'], links: [['Frontend', 'guillenec/clinic-hub-frontend'], ['Backend', 'guillenec/clinic-hub-backend']], color: 'mint', icon: '✳' },
-  { name: 'HaceloCorto', type: 'equipo', label: 'NO COUNTRY · EN EQUIPO', description: 'Un proyecto colaborativo alrededor de la creación y edición de clips. Participé en frontend y backend.', tags: ['Frontend', 'Backend', 'Video'], links: [['Ver repositorio', 'No-Country-simulation/S02-26-Equipo-04-Web-App-Development']], color: 'peach', icon: '▶' },
-  { name: 'GreenEast', type: 'equipo', label: 'NO COUNTRY · EN EQUIPO', description: 'Una experiencia de trabajo colaborativo en la que participé como frontend y aprendí muchísimo.', tags: ['Frontend', 'React', 'Colaboración'], links: [['Ver repositorio', 'No-Country-simulation/s10-19-n-csharp-react']], color: 'sage', icon: '✿' },
+  {
+    name: 'Hacelo Corto', type: 'equipo', label: 'NO COUNTRY · EN EQUIPO',
+    description: 'Una app para convertir videos largos en clips, editarlos y exportarlos. Participé en el frontend y el backend. Usamos FastAPI, PostgreSQL y Redis, con un worker que procesa los videos en segundo plano.',
+    tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Zustand', 'Vitest'],
+    links: [['Ver frontend', 'https://s02-26-equipo-04-web-app-developmen.vercel.app/'], ['Ver repositorio', 'No-Country-simulation/S02-26-Equipo-04-Web-App-Development']],
+    color: 'peach', image: 'assets/hacelo-corto.jpg', imageAlt: 'Portada de Hacelo Corto en inglés, con la propuesta de convertir videos largos en clips listos para publicar'
+  },
+  {
+    name: 'GreenEast', type: 'equipo', label: 'NO COUNTRY · EN EQUIPO',
+    description: 'Trabajé en el frontend: usamos React Router para la navegación y Redux Toolkit para manejar el estado. El equipo de backend usó Node.js, Express, PostgreSQL, Sequelize y JSON Web Tokens. La demo de Netlify no está disponible.',
+    tags: ['Vite', 'React', 'Tailwind CSS', 'Redux Toolkit', 'React Router'],
+    links: [['Ver repositorio', 'No-Country-simulation/s10-19-n-csharp-react']], color: 'sage', icon: '✿'
+  },
   { name: 'Cxperiment', type: 'equipo', label: 'CLIENTA REAL · EN EQUIPO', description: 'Página personal para una clienta real, creada junto a un equipo multidisciplinario de Coderhouse.', tags: ['Frontend', 'Cliente real', 'Equipo'], links: [['Ver repositorio', 'Katalba/cxperiment']], color: 'lavender', icon: '✦' },
   { name: 'Carpincho Security', type: 'equipo', label: 'DEVSPHERE · EN EQUIPO', description: 'Un proyecto realizado con compañeros de DevSphere, explorando soluciones en equipo.', tags: ['DevSphere', 'Colaboración'], links: [['Ver repositorio', 'Dev-Sphere-Hub/Dev-Sphere-Carpincho-Security']], color: 'butter', icon: '◈' },
-  { name: 'Escuela Especial 23', type: 'otros', label: 'PROYECTO WEB', description: 'La web de la Escuela Especial 23: tecnología al servicio de una comunidad.', tags: ['Web', 'Comunidad'], links: [['Ver repositorio', 'scuelaespecial23/web-ee23']], color: 'sky', icon: '✺' },
+  { name: 'Escuela Especial N.º 23', type: 'otros', label: 'WEB INSTITUCIONAL', description: 'Sitio de la escuela de Ingeniero Jacobacci con novedades, galería, contacto y un panel de administración para el equipo de la sede.', tags: ['Next.js', 'React', 'Tailwind CSS', 'Firebase'], links: [['Visitar sitio', 'https://www.escuelaespecial23.com/'], ['Ver repositorio', 'scuelaespecial23/web-ee23']], color: 'sky', image: 'assets/escuela-especial-23.jpg', imageAlt: 'Página de inicio de la Escuela Especial N.º 23 de Ingeniero Jacobacci' },
   { name: 'Blest · Diseño de tienda', type: 'formacion', label: 'UNCO · PROYECTO ACADÉMICO', description: 'Propuesta académica de tienda de merchandising: identidad visual, componentes y diseño adaptable. No es un encargo oficial de la marca.', tags: ['Diseño gráfico', 'UI', 'Penpot'], links: [['Guía de componentes', 'https://canva.link/dz6knge9gmj9w9g'], ['Manual de estilos', 'https://canva.link/lqqofiadmudouqe']], color: 'peach', image: 'assets/blest-componentes.jpg', imageAlt: 'Muestra de pantallas móviles y componentes de la propuesta académica Blest' },
   { name: 'Pingui Wallet', type: 'equipo', label: 'NO COUNTRY · EN EQUIPO', description: 'Proyecto colaborativo de wallet. Comparto las copias disponibles mientras buscamos el repositorio original.', tags: ['Frontend', 'Colaboración'], links: [['Wallet', 'guillenec/wallet'], ['Otra copia', 'guillenec/pinguiWallet']], color: 'mint', icon: '◒' },
   { name: 'Trueka', type: 'equipo', label: 'NO COUNTRY · EN EQUIPO', description: 'Plataforma de intercambio de productos desarrollada en equipo. Participé en frontend; el enlace apunta a una copia.', tags: ['Frontend', 'Colaboración', 'Web'], links: [['Ver copia', 'guillenec/trueka2']], color: 'peach', icon: '↗' },
@@ -17,7 +28,13 @@ const projects = [
   { name: 'Programación Web Avanzada', type: 'formacion', label: 'UNCOMA · EN APRENDIZAJE', description: 'Un proyecto de la universidad donde estoy explorando Flask y Vue.', tags: ['Flask', 'Vue', 'UNCo'], links: [['Ver repositorio', 'guillenec/pwa_uncoma_2026']], color: 'lavender', icon: '✧' },
   { name: 'React + SCSS Shop', type: 'formacion', label: 'CODERHOUSE · PRÁCTICA', description: 'Una práctica de frontend con React y SCSS.', tags: ['React', 'SCSS'], links: [['Ver repositorio', 'guillenec/react_scss_shop']], color: 'sky', icon: '◌' },
   { name: 'CRUD con Redux', type: 'otros', label: 'EXPERIMENTO · EN REVISIÓN', description: 'Una práctica con React y Redux cuyo estado de desarrollo está pendiente de revisar.', tags: ['React', 'Redux', 'CRUD'], links: [['Ver repositorio', 'guillenec/crud-react-redux']], color: 'butter', icon: '＋' },
-  { name: 'Taller Auto', type: 'otros', label: 'PRÁCTICA · LANDING', description: 'Una landing de pruebas para un taller, creada para seguir explorando ideas.', tags: ['Landing', 'Práctica'], links: [['Ver repositorio', 'guillenec/taller-auto']], color: 'sage', icon: '↗' },
+  {
+    name: 'Taller Auto', type: 'otros', label: 'PRÁCTICA · LANDING',
+    description: 'Una web de práctica para un taller de chapa y pintura. Permite recorrer los servicios y la galería de trabajos en español o en inglés.',
+    tags: ['React', 'Tailwind CSS', 'Vercel'],
+    links: [['Visitar sitio', 'https://taller-auto.vercel.app/'], ['Ver repositorio', 'guillenec/taller-auto']],
+    color: 'sage', image: 'assets/taller-auto.jpg', imageAlt: 'Portada en inglés de TallerPro con autos clásicos y accesos al presupuesto y la galería'
+  },
   { name: 'Test Game App', type: 'equipo', label: 'DEVSPHERE · EN EQUIPO', description: 'Otro proyecto compartido junto a compañeros de DevSphere.', tags: ['DevSphere', 'Colaboración'], links: [['Ver repositorio', 'Dev-Sphere-Hub/test-game-app']], color: 'peach', icon: '✺' }
 ];
 
@@ -90,4 +107,19 @@ if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-mot
     if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); }
   }), { threshold: 0.12 });
   document.querySelectorAll('.reveal').forEach(element => { element.classList.add('will-reveal'); observer.observe(element); });
+
+  const tagline = document.querySelector('.tagline');
+  let wordIndex = 0;
+  for (const line of Array.from(tagline.childNodes)) {
+    if (line.nodeType !== Node.TEXT_NODE) continue;
+    const words = line.textContent.split(' ').map(word => {
+      const span = document.createElement('span');
+      span.className = 'tagline-word';
+      span.style.setProperty('--delay', `${wordIndex++ * 60}ms`);
+      span.textContent = word;
+      return span;
+    });
+    line.replaceWith(...words.flatMap((word, index) => index ? [' ', word] : [word]));
+  }
+  observer.observe(tagline);
 }

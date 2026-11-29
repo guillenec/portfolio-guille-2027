@@ -4,8 +4,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fbf8f1">
-  <meta name="description" content="Portfolio de Guillermo Neculqueo, desarrollador frontend y administrador de sistemas Linux.">
-  <title>Guillermo Neculqueo — Desarrollador web</title>
+  <title>Guillermo Neculqueo | Desarrollo frontend y sistemas Linux</title>
+  <meta name="description" content="Conocé los proyectos web de Guillermo Neculqueo: aplicaciones en React y JavaScript, trabajo en equipo con No Country y formación en sistemas Linux.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:title" content="Guillermo Neculqueo | Portfolio frontend">
+  <meta property="og:description" content="Conocé mi trabajo más reciente: la web de la Escuela Especial N.º 23 de Ingeniero Jacobacci, con un panel para que la escuela publique sus novedades y fotos.">
+  <meta property="og:image" content="https://raw.githubusercontent.com/guillenec/portfolio-guille-2027/HEAD/assets/escuela-especial-23.jpg">
+  <meta property="og:image:alt" content="Portada del sitio de la Escuela Especial N.º 23 con una foto de la sede en Ingeniero Jacobacci">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"ProfilePage","mainEntity":{"@type":"Person","name":"Guillermo Neculqueo","jobTitle":"Desarrollador web","knowsAbout":["React","JavaScript","Linux"],"sameAs":["https://github.com/guillenec","https://www.linkedin.com/in/guillermoagustinneculqueo/"]}}
+  </script>
   <script>
     try {
       const savedTheme = localStorage.getItem('portfolio-theme');
@@ -14,7 +25,7 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script src="app.js" type="module"></script>
 </head>
@@ -30,10 +41,10 @@
     <section class="hero wrap" id="inicio">
       <div class="hero-copy">
         <p class="eyebrow"><span class="dot"></span> HOLA, SOY GUILLE <span class="wave">✳</span></p>
-        <h1 class="intro-title">Ideas que toman <span>forma</span> en la web<span class="period">.</span></h1>
-        <p class="hero-description">Soy Guillermo Neculqueo, desarrollador web con corazón frontend, curiosidad por el backend y muchas ganas de seguir creando.</p>
-        <div class="hero-actions"><a class="button button-dark" href="#proyectos">Explorá mis proyectos <span>↗</span></a><a class="text-link" href="#sobre-mi">Un poco sobre mí <span>↓</span></a></div>
-        <div class="hero-note"><span class="tiny-sun">✳</span><span>Diseño, código y un poquito de curiosidad.</span></div>
+        <h1 class="intro-title heading-1">Ideas que toman<br>forma en la web.</h1>
+        <p class="hero-description">Soy Guillermo Neculqueo. Desarrollo interfaces con React y JavaScript. Me gusta tanto dar forma a una pantalla como entender el sistema Linux que hay detrás.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#proyectos">Explorá mis proyectos <span aria-hidden="true">↓</span></a></div>
+        <div class="hero-note"><span class="tiny-sun" aria-hidden="true">✳</span><span>Mi último proyecto: la web de la Escuela Especial N.º 23.</span></div>
       </div>
       <div class="hero-art">
         <div class="art-caption"><span>UN GUSTO</span><span>CONOCERTE ↘</span></div>
@@ -43,7 +54,6 @@
       </div>
       <a href="#sobre-mi" class="scroll-note">DESLIZÁ PARA EXPLORAR <span>↓</span></a>
     </section>
-    <div class="ticker" aria-hidden="true"><div>CREAR <span>✳</span> APRENDER <span>✳</span> COMPARTIR <span>✳</span> CREAR <span>✳</span> APRENDER <span>✳</span> COMPARTIR <span>✳</span> CREAR <span>✳</span> APRENDER <span>✳</span> COMPARTIR <span>✳</span></div></div>
     <section class="about section wrap" id="sobre-mi">
       <span class="background-shape shape-about" aria-hidden="true">✺</span>
       <div class="section-intro reveal"><p class="eyebrow"><span class="section-number">01 /</span> UN POCO DE MÍ <span class="section-charm charm-peach" aria-hidden="true">✳</span></p><h2>Detrás del <em>código.</em></h2><p class="section-lead">La tecnología me gusta más cuando nos acerca a las personas.</p></div>
@@ -65,6 +75,15 @@
       <span class="background-shape shape-projects-bottom" aria-hidden="true">✿</span>
       <div class="wrap section">
         <div class="projects-heading reveal"><div><p class="eyebrow"><span class="section-number">03 /</span> COSAS QUE FUI CREANDO <span class="section-charm charm-butter" aria-hidden="true">✺</span></p><h2>Proyectos con <em>historia.</em></h2></div><p>Algunos nacieron en equipo, otros estudiando. Todos me dejaron algo para aprender.</p></div>
+        <article class="featured-project">
+          <img src="assets/escuela-especial-23.jpg" width="1373" height="914" loading="lazy" alt="Portada en modo oscuro de la Escuela Especial N.º 23, con la entrada de la sede y la sección sobre su propuesta educativa">
+          <div><p class="eyebrow">Proyecto destacado · Ingeniero Jacobacci, Río Negro</p>
+            <h3 class="heading-3">Escuela Especial N.º 23</h3>
+            <p>La web acerca la educación especial a la comunidad de la Región Sur. Las familias pueden conocer lo que se hace en la sede, ver fotos de las actividades y ponerse en contacto con la escuela.</p>
+            <p>Desde el panel de administración, el equipo de la escuela puede publicar novedades y actualizar la galería. Para la interfaz usé Next.js, React y Tailwind CSS, y para el backend, Firebase.</p>
+            <a class="feature-link" href="https://www.escuelaespecial23.com/">Visitá la web de la escuela ↗</a>
+          </div>
+        </article>
         <div class="filter-bar" role="group" aria-label="Filtrar proyectos"><button class="filter active" data-filter="todos" aria-pressed="true">Todos</button><button class="filter" data-filter="equipo" aria-pressed="false">En equipo</button><button class="filter" data-filter="formacion" aria-pressed="false">Formación</button><button class="filter" data-filter="otros" aria-pressed="false">Otros proyectos</button><span class="project-count" aria-live="polite"></span></div>
         <div class="project-grid" id="project-grid"></div>
         <nav class="pagination" aria-label="Páginas de proyectos" hidden></nav>
@@ -72,6 +91,7 @@
       </div>
     </section>
     <section class="contact section wrap" id="contacto">
+      <p class="tagline heading-3">Diseñar para las personas.<br>Compartir el código para seguir aprendiendo.</p>
       <div class="contact-card reveal">
         <div class="contact-flower" aria-hidden="true">✳</div>
         <p class="eyebrow">04 / &nbsp; HABLEMOS <span class="section-charm charm-peach" aria-hidden="true">✳</span></p><h2>Las buenas ideas<br>empiezan con un <em>hola.</em></h2><p>¿Tenés un proyecto, una idea o simplemente querés conectar? Me encantará leerte.</p><div class="contact-actions"><a class="button button-dark" href="mailto:guillermoneculqueo@gmail.com">Escribime un mail <span>↗</span></a><a class="contact-social" href="https://github.com/guillenec" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a class="contact-social" href="https://www.linkedin.com/in/guillermoagustinneculqueo/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></div>
