@@ -1,5 +1,5 @@
 const projects = [
-  { name: 'Clinic Hub', type: 'equipo', label: 'NO COUNTRY · EN EQUIPO', description: 'Una plataforma creada en equipo, donde empecé en frontend y también participé en backend.', tags: ['Frontend', 'Backend', 'Colaboración'], links: [['Frontend', 'guillenec/clinic-hub-frontend'], ['Backend', 'guillenec/clinic-hub-backend']], color: 'mint', icon: '✳' },
+  { name: 'Clinic Hub', type: 'equipo', label: 'NO COUNTRY · EN EQUIPO', description: 'Una plataforma creada en equipo, donde empecé en frontend y también participé en backend.', tags: ['Frontend', 'Backend', 'Colaboración'], links: [['Frontend', 'guillenec/clinic-hub-frontend'], ['Backend', 'guillenec/clinic-hub-backend']], color: 'mint', icon: '✦' },
   {
     name: 'Hacelo Corto', type: 'equipo', label: 'NO COUNTRY · EN EQUIPO',
     description: 'Una app para convertir videos largos en clips, editarlos y exportarlos. Participé en el frontend y el backend. Usamos FastAPI, PostgreSQL y Redis, con un worker que procesa los videos en segundo plano.',
@@ -11,7 +11,7 @@ const projects = [
     name: 'GreenEast', type: 'equipo', label: 'NO COUNTRY · EN EQUIPO',
     description: 'Trabajé en el frontend: usamos React Router para la navegación y Redux Toolkit para manejar el estado. El equipo de backend usó Node.js, Express, PostgreSQL, Sequelize y JSON Web Tokens. La demo de Netlify no está disponible.',
     tags: ['Vite', 'React', 'Tailwind CSS', 'Redux Toolkit', 'React Router'],
-    links: [['Ver repositorio', 'No-Country-simulation/s10-19-n-csharp-react']], color: 'sage', icon: '✿'
+    links: [['Ver repositorio', 'No-Country-simulation/s10-19-n-csharp-react']], color: 'sage', icon: '◈'
   },
   { name: 'Cxperiment', type: 'equipo', label: 'CLIENTA REAL · EN EQUIPO', description: 'Página personal para una clienta real, creada junto a un equipo multidisciplinario de Coderhouse.', tags: ['Frontend', 'Cliente real', 'Equipo'], links: [['Ver repositorio', 'Katalba/cxperiment']], color: 'lavender', icon: '✦' },
   { name: 'Carpincho Security', type: 'equipo', label: 'DEVSPHERE · EN EQUIPO', description: 'Un proyecto realizado con compañeros de DevSphere, explorando soluciones en equipo.', tags: ['DevSphere', 'Colaboración'], links: [['Ver repositorio', 'Dev-Sphere-Hub/Dev-Sphere-Carpincho-Security']], color: 'butter', icon: '◈' },
@@ -19,7 +19,7 @@ const projects = [
   { name: 'Blest · Diseño de tienda', type: 'formacion', label: 'UNCO · PROYECTO ACADÉMICO', description: 'Propuesta académica de tienda de merchandising: identidad visual, componentes y diseño adaptable. No es un encargo oficial de la marca.', tags: ['Diseño gráfico', 'UI', 'Penpot'], links: [['Guía de componentes', 'https://canva.link/dz6knge9gmj9w9g'], ['Manual de estilos', 'https://canva.link/lqqofiadmudouqe']], color: 'peach', image: 'assets/blest-componentes.jpg', imageAlt: 'Muestra de pantallas móviles y componentes de la propuesta académica Blest' },
   { name: 'Pingui Wallet', type: 'equipo', label: 'NO COUNTRY · EN EQUIPO', description: 'Proyecto colaborativo de wallet. Comparto las copias disponibles mientras buscamos el repositorio original.', tags: ['Frontend', 'Colaboración'], links: [['Wallet', 'guillenec/wallet'], ['Otra copia', 'guillenec/pinguiWallet']], color: 'mint', icon: '◒' },
   { name: 'Trueka', type: 'equipo', label: 'NO COUNTRY · EN EQUIPO', description: 'Plataforma de intercambio de productos desarrollada en equipo. Participé en frontend; el enlace apunta a una copia.', tags: ['Frontend', 'Colaboración', 'Web'], links: [['Ver copia', 'guillenec/trueka2']], color: 'peach', icon: '↗' },
-  { name: 'PinguiShop', type: 'formacion', label: 'CODERHOUSE · REACT', description: 'Proyecto final del curso de React JS: una tienda para poner en práctica lo aprendido.', tags: ['React', 'E-commerce'], links: [['Ver repositorio', 'guillenec/pinguiShop']], color: 'lavender', icon: '✳' },
+  { name: 'PinguiShop', type: 'formacion', label: 'CODERHOUSE · REACT', description: 'Proyecto final del curso de React JS: una tienda para poner en práctica lo aprendido.', tags: ['React', 'E-commerce'], links: [['Ver repositorio', 'guillenec/pinguiShop']], color: 'lavender', icon: '✦' },
   { name: 'Funkoshop', type: 'formacion', label: 'CODERHOUSE · JAVASCRIPT', description: 'Tienda online desarrollada con JavaScript vanilla como proyecto final de curso.', tags: ['JavaScript', 'Vanilla', 'E-commerce'], links: [['Ver repositorio', 'guillenec/tienda_js_coder']], color: 'butter', icon: '★' },
   { name: 'Radio Procedilinux', type: 'formacion', label: 'UTN · HTML Y CSS', description: 'Proyecto final de HTML y CSS, parte de mis primeros pasos en desarrollo web.', tags: ['HTML', 'CSS', 'UTN'], links: [['Ver repositorio', 'guillenec/radio_procedilinux']], color: 'sky', icon: '♫' },
   { name: 'Merchandising', type: 'formacion', label: 'UTN · WEB ESTÁTICA', description: 'Uno de mis primeros proyectos finales: una web estática construida con Bootstrap.', tags: ['Bootstrap', 'HTML', 'CSS'], links: [['Ver repositorio', 'guillenec/merchandising']], color: 'sage', icon: '✦' },
@@ -35,7 +35,7 @@ const projects = [
     links: [['Visitar sitio', 'https://taller-auto.vercel.app/'], ['Ver repositorio', 'guillenec/taller-auto']],
     color: 'sage', image: 'assets/taller-auto.jpg', imageAlt: 'Portada en inglés de TallerPro con autos clásicos y accesos al presupuesto y la galería'
   },
-  { name: 'Test Game App', type: 'equipo', label: 'DEVSPHERE · EN EQUIPO', description: 'Otro proyecto compartido junto a compañeros de DevSphere.', tags: ['DevSphere', 'Colaboración'], links: [['Ver repositorio', 'Dev-Sphere-Hub/test-game-app']], color: 'peach', icon: '✺' }
+  { name: 'Test Game App', type: 'equipo', label: 'DEVSPHERE · EN EQUIPO', description: 'Otro proyecto compartido junto a compañeros de DevSphere.', tags: ['DevSphere', 'Colaboración'], links: [['Ver repositorio', 'Dev-Sphere-Hub/test-game-app']], color: 'peach', icon: '✧' }
 ];
 
 const grid = document.querySelector('#project-grid');
@@ -70,7 +70,7 @@ function renderProjects() {
   const visible = filtered.slice((currentPage - 1) * pageSize, currentPage * pageSize);
   grid.innerHTML = visible.map((project, index) => `
     <article class="project-card">
-      <div class="project-art ${project.color}${project.image ? ' project-art-image' : ''}">${project.image ? `<img src="${project.image}" alt="${project.imageAlt}" loading="lazy">` : `<span class="card-index">${String(projects.indexOf(project) + 1).padStart(2, '0')} / ${String(projects.length).padStart(2, '0')}</span><span class="card-symbol" aria-hidden="true">${project.icon}</span><span class="card-art-label">UN PROYECTO CON HISTORIA ✳</span>`}</div>
+      <div class="project-art ${project.color}${project.image ? ' project-art-image' : ''}">${project.image ? `<img src="${project.image}" alt="${project.imageAlt}" loading="lazy">` : `<span class="card-index">${String(projects.indexOf(project) + 1).padStart(2, '0')} / ${String(projects.length).padStart(2, '0')}</span><span class="card-symbol" aria-hidden="true">${project.icon}</span><span class="card-art-label">UN PROYECTO CON HISTORIA ✦</span>`}</div>
       <div class="card-body"><p class="card-label">${project.label}</p><h3>${project.name}</h3><p class="card-description">${project.description}</p><div class="tags">${project.tags.map(tag => `<span>${tag}</span>`).join('')}</div><div class="card-links">${project.links.map(([label, url]) => `<a href="${url.startsWith('https://') ? url : `https://github.com/${url}`}" target="_blank" rel="noopener noreferrer">${label} <span>↗</span></a>`).join('')}</div></div>
     </article>`).join('');
   count.textContent = `${filtered.length} PROYECTOS${totalPages > 1 ? ` · PÁGINA ${currentPage} DE ${totalPages}` : ''}`;
@@ -94,10 +94,6 @@ pagination.addEventListener('click', event => {
   if (!button || button.disabled) return;
   currentPage = Number(button.dataset.page);
   renderProjects();
-  document.querySelector('#proyectos').scrollIntoView({
-    behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
-    block: 'start'
-  });
   pagination.querySelector('[aria-current="page"]')?.focus({ preventScroll: true });
 });
 renderProjects();
